@@ -11,6 +11,7 @@ public sealed class KenshiRingsMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        new global::Meitou.KenshiRingsRussian.Mod().Initialize(context);
         bool shared = ModSlots.Of("eyes_eyes") != null;
         string layout = shared ? "RingsShared.layout" : "KenshiRing_InventoryCharacterWindow.layout";
         string file = GameFiles.Resolve(Path.Combine(context.Folder, "gui/layout", layout));
